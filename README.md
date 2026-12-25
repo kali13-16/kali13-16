@@ -1,37 +1,51 @@
 # Hi, I'm Manish 👋
 
-I'm a B.Tech + MBA student, currently exploring the cybersecurity field and trying to get better through practical work.
+I'm a B.Tech + MBA student at PP Savani University, specialising in Cyber Security. I'm building my skills through hands-on labs, small development projects and practical experiments.
 
-Most of my time goes into learning web security, solving labs and experimenting with different tools. I also enjoy building things rather than just studying the theory.
+My current focus is **web application security**. I'm also exploring how security monitoring can be applied to IoT devices.
 
-### What I'm up to
+## What I'm working on
 
-- Working through labs on Hack The Box.
-- Practicing web vulnerabilities on PortSwigger Web Security Academy.
-- Learning to use tools like Burp Suite, OWASP ZAP, Nmap and Wireshark.
-- Building a college minor project called **IoT Sentinel**.
-- Improving my Linux, Python and networking skills.
+- Practising web security concepts through Hack The Box and PortSwigger Web Security Academy.
+- Learning and using tools such as Burp Suite, OWASP ZAP, Nmap and Wireshark.
+- Building **IoT Sentinel**, a college minor project that aims to monitor IoT environments and identify unusual device or network behaviour. It is still in development.
+- Improving my Linux, networking and programming fundamentals.
 
-### Currently building
+## Projects
 
-**IoT Sentinel**
+### [EventHub — Event Management System](https://github.com/kali13-16/event-management-system)
+A PHP and MySQL-based event management website. It includes user registration and login, event browsing, event creation, bookings, booking cancellation and a dashboard.
 
-A college minor project focused on monitoring IoT devices and identifying unusual changes in their network behaviour.
+**Tech:** HTML, CSS, JavaScript, PHP, MySQL
 
-We're using ESP32 and Raspberry Pi together to collect device and network information, analyse it and display possible security risks through a local dashboard.
+### IoT Sentinel — In progress
+A college minor project focused on IoT security monitoring and assessment. The planned system combines ESP32-based wireless observations with Raspberry Pi-based network analysis. Development is ongoing, so the complete monitoring and assessment workflow is not yet finished.
 
-**Tools we're working with:** Python, Flask, SQLite, ESP32, Raspberry Pi and Nmap.
+**Planned stack:** Python, ESP32, Raspberry Pi, SQLite, Nmap
 
-### Tools & Technologies
+## Skills and tools
 
-- **Languages:** Python, C, Java
-- **Security:** Burp Suite, OWASP ZAP, Nmap, Wireshark
-- **Environment:** Kali Linux, Linux
-- **Development:** HTML, CSS, JavaScript, Flask, SQLite
-- **Hardware:** ESP32, Raspberry Pi
+- **Programming:** Python, Java, C, PHP, JavaScript, SQL
+- **Web development:** HTML, CSS, JavaScript, PHP, MySQL
+- **Security tools:** Burp Suite, OWASP ZAP, Nmap, Wireshark, FFUF, Feroxbuster
+- **Systems and networking:** Kali Linux, Linux CLI, Windows, TCP/IP, DNS, VPN fundamentals
+- **Hardware / IoT:** ESP32, Raspberry Pi
+- **Other:** Git, GitHub, SQLite
 
-### What you'll find here
+## Learning
 
-This GitHub is where I plan to keep my projects, practical experiments, lab notes and things I learn along the way.
+- Hack The Box — Junior Cybersecurity Analyst learning path completed.
+- Hack The Box — Web Penetration Tester path in progress.
+- PortSwigger Web Security Academy — practising web application security labs.
 
-I'm still learning, so expect work in progress, experiments and improvements.
+## Academic
+
+- B.Tech + MBA, Cyber Security — PP Savani University
+- Current CGPA: **8.20**
+- Secured **Rank 1** in B.Tech + MBA (Computer Branch), Semester 2 (AY 2024–25).
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/manish-mishra-896202327)
+
+I'm using this space to document projects, lab work and things I learn. I'll keep updating it as I build and practise more.
